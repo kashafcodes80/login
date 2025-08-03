@@ -1,0 +1,69 @@
+/* General reset and background */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #e0e5ec;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Login card container */
+.card {
+  background: #e0e5ec;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 10px 10px 20px #a3b1c6,
+              -10px -10px 20px #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 300px;
+  text-align: center;
+}
+
+/* Raised look for inputs */
+.input {
+  margin: 10px 0;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  background: #e0e5ec;
+  box-shadow: 6px 6px 10px #a3b1c6,
+              -6px -6px 10px #ffffff;
+  outline: none;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect for inputs */
+.input:hover,
+.neumorphic-input:focus {
+  box-shadow: inset 4px 4px 6px #a3b1c6,
+              inset -4px -4px 6px #ffffff;
+}
+
+/* Button styles */
+.button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #e0e5ec;
+  box-shadow: 6px 6px 10px #a3b1c6,
+              -6px -6px 10px #ffffff;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+/* Button hover effect */
+.button:hover {
+  box-shadow: inset 4px 4px 6px #a3b1c6,
+              inset -4px -4px 6px #ffffff;
+  color: #333;
+}
+
